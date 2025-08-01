@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" class="font-inter">
+
+<head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>OTP Timer Task</title>
+   <script src="https://cdn.tailwindcss.com"></script>
+   <style>
+     *{
+      font-family: sans-serif;
+     }
+   </style>
+</head>
+
+<body class="bg-gradient-to-tr from-slate-100 to-slate-200 min-h-screen flex items-center justify-center px-4">
+
+   <div class="bg-white w-full max-w-md p-8 rounded-2xl shadow-xl text-center">
+      <h2 id="text" class="text-xl sm:text-2xl font-semibold text-gray-800 mb-6">
+         Click to send OTP
+      </h2>
+
+      <button id="btn"
+         class="w-full sm:w-auto px-6 py-2 text-white bg-blue-600 hover:bg-blue-700 transition rounded-lg font-medium disabled:opacity-50 disabled:cursor-not-allowed">
+         Send OTP
+      </button>
+   </div>
+
+   <script src="script.js"></script>
+</body>
+
+</html>
